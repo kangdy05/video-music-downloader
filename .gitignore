@@ -1,0 +1,67 @@
+# Local environments and caches
+/venv/
+/.venv/
+/node_modules/
+/models/
+/cache/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Credentials and browser session data: never commit
+.env
+.env.*
+!.env.example
+!.env.sample
+cookies*.txt
+*cookies*.json
+credentials.json
+credentials.*.json
+secrets.json
+secrets.*.json
+/browser-auth/
+/auth/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Ad hoc backups; curated history remains tracked
+/history/backups/
+*.bak
+*.bak.*
+
+# Downloads, incomplete transfers, and execution output
+/downloads/
+/output/
+/logs/
+/tmp/
+*.mp4
+*.mkv
+*.webm
+*.mov
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.aac
+*.srt
+*.vtt
+*.ass
+*.part
+*.part-Frag*
+*.ytdl
+*.aria2
+*.info.json
+*.log
+*.tmp
+*.temp
+
+# Editor and OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
