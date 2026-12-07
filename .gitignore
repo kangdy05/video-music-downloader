@@ -2,6 +2,7 @@
 /venv/
 /.venv/
 /node_modules/
+/runtime/
 /models/
 /cache/
 __pycache__/
@@ -65,3 +66,6 @@ secrets.*.json
 .idea/
 .DS_Store
 Thumbs.db
+
+cookies*.txt*
+*.bak-*

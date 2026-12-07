@@ -1,2 +1,4 @@
 # Video/Audio IDs to NEVER download (one per line)
+# AV entries are automatically expanded to BV IDs offline by scripts/blocklist.py
+# AV116588816631835 == BV1SgLE6GEV5
 AV116588816631835
